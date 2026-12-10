@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<title>Karna: Resurgence</title>
+<link rel="stylesheet" href="./src/style.css" />
+<script type="importmap">
+{ "imports": { "three": "https://esm.sh/three@0.160.0" } }
+</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<div id="hud">
+  <div id="bars">
+    <span class="lbl">VITALITY</span>
+    <div class="track"><div id="hp"></div></div>
+    <span class="lbl">SURYA CREST</span>
+    <div class="track"><div id="crest"></div></div>
+  </div>
+  <div id="phase">DAY — INVESTIGATE</div>
+  <div id="objective"></div>
+  <canvas id="minimap" width="150" height="150"></canvas>
+  <div id="toast"></div>
+</div>
+
+<div id="touch">
+  <div class="pad">
+    <button data-key="KeyW">▲</button>
+    <div class="row">
+      <button data-key="KeyA">◀</button>
+      <button data-key="KeyS">▼</button>
+      <button data-key="KeyD">▶</button>
+    </div>
+  </div>
+  <div class="acts">
+    <button data-act="attack">HIT</button>
+    <button data-act="burst">Q</button>
+    <button data-act="interact">E</button>
+  </div>
+</div>
+
+<div id="title">
+  <p class="kicker">CHAPTER I · THE SOLAR AWAKENING</p>
+  <h1>KARNA<span>:</span> RESURGENCE</h1>
+  <p class="sub">The crest burns. By daylight you dig through the tycoon's city — by night the Asuras come. Pick who wakes up.</p>
+  <div id="chars"></div>
+  <button id="start">ENTER THE CITY</button>
+  <p class="keys">WASD move · drag to look · Space jump · click attack<br>Q Kavacha · right-click spear · E interact · T meditate</p>
+</div>
+
+<div id="dead">
+  <h2>THE CREST DIMS</h2>
+  <p id="deadstat"></p>
+  <button id="respawn">RISE AGAIN</button>
+</div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
